@@ -26,7 +26,7 @@ Once confirmed, your Firebase Authentication account and all daily journal entri
 
 If you have uninstalled **MorrowLog** or no longer have access to your device, you can still request permanent deletion of your account and data:
 
-1. Send an email to **\[INSERT YOUR SUPPORT EMAIL HERE\]** from the **Google email address** you used to sign in to MorrowLog.
+1. Send an email to ankurvadhwani33@gmail.com from the **Google email address** you used to sign in to MorrowLog.
 2. Use the subject line: **Account Deletion Request – MorrowLog**
 3. Include a brief message confirming that you want your MorrowLog account and all associated journal entries permanently deleted.
 
@@ -44,6 +44,6 @@ We will verify your request and permanently delete your account and associated C
 
 ## Contact Us
 
-If you encounter any issues while deleting your account, please contact us at **\[INSERT YOUR SUPPORT EMAIL HERE\]**.
+If you encounter any issues while deleting your account, please contact us at ankurvadhwani33@gmail.com
 
 *View our [Privacy Policy](./).*
