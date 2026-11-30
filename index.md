@@ -134,4 +134,4 @@ We may update Our Privacy Policy from time to time (for example, if We add new f
 If You have any questions about this Privacy Policy, or if You wish to request access to or deletion of Your data, You can contact Us:
 
 * **By email:** ankurvadhwani33@gmail.com
-* **Account Deletion Portal:** [INSERT YOUR WEB DELETION PAGE URL HERE]
+* **Account Deletion Portal:** https://compromised-creator.github.io/morrowlog-privacy/delete-account
